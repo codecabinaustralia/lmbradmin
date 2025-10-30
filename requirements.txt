@@ -1,0 +1,6 @@
+streamlit
+supabase
+python-dotenv
+requests
+ffmpeg-python
+pandas

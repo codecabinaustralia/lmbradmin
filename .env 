@@ -1,0 +1,7 @@
+SUPABASE_URL=https://cmxaisygylwpofyjsfly.supabase.co
+SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNteGFpc3lneWx3cG9meWpzZmx5Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1NTA3NzcxOCwiZXhwIjoyMDcwNjUzNzE4fQ.NXnVJNTh6XvtyHCM7x2-Bcz_2JTOJzPehvqEgmrctiQ
+BUNNY_STORAGE_HOST=syd.storage.bunnycdn.com
+BUNNY_STORAGE_ZONE=lmbr
+BUNNY_STORAGE_USER=lmbr
+BUNNY_STORAGE_PASS=d26c83c7-e641-46de-be0497a10138-1c65-4131
+BUNNY_CDN_URL=https://lmbr.b-cdn.net
